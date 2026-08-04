@@ -1,0 +1,5 @@
+# Ignore uploaded PDFs and runtime artifacts
+uploads/
+.venv/
+__pycache__/
+*.pyc

@@ -1,9 +1,20 @@
 import express from "express"
 // const express = require('express');
-const app = express()
-const port = 3000
+import redis from "./config/redis.js";
 
-app.get('/', (req:any, res:any) => {
+const app = express()
+const port = 3000;
+
+(async () => {
+  await redis.set("test", "Hello Redis");
+  const value = await redis.get("test");
+
+  console.log(value);
+
+  await redis.quit();
+})();
+
+app.get('/', (req: any, res: any) => {
   res.send('Hello World!')
 })
 

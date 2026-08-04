@@ -33,5 +33,6 @@
   },
   "devDependencies": {
     "tsx": "^4.23.5"
-  }
+  },
+    "type": "module"
 }
